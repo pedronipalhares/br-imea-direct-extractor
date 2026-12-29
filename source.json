@@ -1,0 +1,49 @@
+{
+  "name": "Brazil · IMEA",
+  "hosts": [
+    "api1.imea.com.br",
+    "portal.imea.com.br"
+  ],
+  "credentials": [
+    "IMEA_PASSWORD",
+    "IMEA_USERNAME"
+  ],
+  "steps": [
+    {
+      "name": "br_imea_direct",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "IMEA_PASSWORD",
+        "IMEA_USERNAME"
+      ],
+      "outputs": {
+        "datasets": [
+          "BR_IMEA_*_*_PERCENTAGE.csv",
+          "BR_IMEA_CORN_COMMERCIALIZATION_PERCENTAGE.csv",
+          "BR_IMEA_CORN_HARVEST_PERCENTAGE.csv",
+          "BR_IMEA_CORN_PLANTING_PERCENTAGE.csv",
+          "BR_IMEA_COTTON_COMMERCIALIZATION_PERCENTAGE.csv",
+          "BR_IMEA_COTTON_HARVEST_PERCENTAGE.csv",
+          "BR_IMEA_COTTON_PLANTING_PERCENTAGE.csv",
+          "BR_IMEA_CROP_PERCENTAGE_DETAILED.csv",
+          "BR_IMEA_CROP_PERCENTAGE_PROGRESS.csv",
+          "BR_IMEA_SOY_COMMERCIALIZATION_PERCENTAGE.csv",
+          "BR_IMEA_SOY_HARVEST_PERCENTAGE.csv",
+          "BR_IMEA_SOY_PLANTING_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_CORN_COMMERCIALIZATION_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_CORN_HARVEST_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_CORN_PLANTING_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_COTTON_COMMERCIALIZATION_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_COTTON_HARVEST_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_COTTON_PLANTING_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_SOY_COMMERCIALIZATION_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_SOY_HARVEST_PERCENTAGE.csv",
+          "INFO -   BR_IMEA_SOY_PLANTING_PERCENTAGE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
