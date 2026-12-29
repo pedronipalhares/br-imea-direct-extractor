@@ -42,6 +42,8 @@ Open `.env` in a text editor. Existing environment variables take precedence. Ne
 
 Set `IMEA_START_DATE=YYYY-MM-DD` to bound a first run. The verification run starts in September 2026. The full history requires many monthly requests.
 
+The command writes one file for each crop and activity with observations in the selected window. Planting and harvest series are seasonal. A September start may return commercialization and soybean planting without the earlier harvest.
+
 ## Run and verify
 
 ```sh
@@ -65,20 +67,9 @@ Look under `datasets/`. The runner checks for populated files and reports how ma
 | `BR_IMEA_COTTON_COMMERCIALIZATION_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
 | `BR_IMEA_COTTON_HARVEST_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
 | `BR_IMEA_COTTON_PLANTING_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
-| `BR_IMEA_CROP_PERCENTAGE_DETAILED.csv` | Source-dependent fields. Inspect the output header. |
-| `BR_IMEA_CROP_PERCENTAGE_PROGRESS.csv` | Source-dependent fields. Inspect the output header. |
 | `BR_IMEA_SOY_COMMERCIALIZATION_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
 | `BR_IMEA_SOY_HARVEST_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
 | `BR_IMEA_SOY_PLANTING_PERCENTAGE.csv` | `date`, `year`, `month`, `crop`, `state`, `harvest_season`, `percentage` |
-| `INFO -   BR_IMEA_CORN_COMMERCIALIZATION_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_CORN_HARVEST_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_CORN_PLANTING_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_COTTON_COMMERCIALIZATION_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_COTTON_HARVEST_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_COTTON_PLANTING_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_SOY_COMMERCIALIZATION_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_SOY_HARVEST_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_IMEA_SOY_PLANTING_PERCENTAGE.csv` | Source-dependent fields. Inspect the output header. |
 
 ## Inspect a result
 
